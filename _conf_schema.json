@@ -1,0 +1,26 @@
+{
+  "image_hosting_enabled": {
+    "type": "bool",
+    "description": "启用 COS 图床兜底",
+    "hint": "QQ 临时素材满额（40035007）或上传失败时，自动改用腾讯云 COS 的签名链接。关闭则只用 QQ 素材。",
+    "default": true
+  },
+  "image_hosting_env_path": {
+    "type": "string",
+    "description": "COS 凭证文件路径",
+    "hint": "KEY=VALUE 格式，需含 TENCENT_COS_SECRET_ID / SECRET_KEY / BUCKET / REGION。可写绝对路径，也可只写文件名（相对 data 目录）。",
+    "default": "/root/AstrBot/data/image_hosting.env"
+  },
+  "image_hosting_signed_ttl": {
+    "type": "int",
+    "description": "签名链接有效期（秒）",
+    "hint": "默认 259200 = 3 天。",
+    "default": 259200
+  },
+  "image_hosting_force_cos": {
+    "type": "bool",
+    "description": "强制走 COS（测试用）",
+    "hint": "跳过 QQ 素材直接走 COS，验证完记得关掉。",
+    "default": false
+  }
+}
