@@ -1,0 +1,22 @@
+name: astrbot_plugin_west_meta
+display_name: 西玄工具
+short_desc: 西洋占星/人类图/数字命理/雷诺曼/玛雅历/印度占星排盘计算。
+desc: |
+  西玄排盘与抽牌计算工具，只输出计算结果，不做 AI 解读。
+  包含西洋本命星盘、行运盘、合盘、人类图、数字命理、雷诺曼、玛雅卓金历、印度占星基础。
+  群聊中涉及生日/时间/姓名等隐私信息时会提示建议私聊使用。
+version: "v1.0.0"
+author: 雨爲
+repo: ""
+astrbot_version: ">=4.16,<5"
+category: entertainment
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+tags:
+  - 西玄
+  - 占星
+  - 人类图
+  - 数字命理
+  - 雷诺曼
